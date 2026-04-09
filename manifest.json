@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "LLM Visual Snapshot",
+  "version": "1.0.0",
+  "description": "Captures a compact visual/layout snapshot of the current page for use with LLMs.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "LLM Visual Snapshot"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [],
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}

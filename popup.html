@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LLM Visual Snapshot</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #1a1a2e;
+      color: #e0e0e0;
+      width: 260px;
+      padding: 16px;
+    }
+    h1 {
+      font-size: 13px;
+      font-weight: 600;
+      color: #a78bfa;
+      margin-bottom: 12px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    #btn {
+      width: 100%;
+      padding: 10px 14px;
+      background: #7c3aed;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+    #btn:hover { background: #6d28d9; }
+    #btn:active { background: #5b21b6; }
+    #btn:disabled { background: #4b5563; cursor: not-allowed; }
+    #status {
+      margin-top: 10px;
+      font-size: 12px;
+      min-height: 18px;
+      text-align: center;
+      color: #9ca3af;
+    }
+    #status.ok { color: #34d399; }
+    #status.err { color: #f87171; }
+    .info {
+      margin-top: 12px;
+      font-size: 11px;
+      color: #6b7280;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <h1>LLM Visual Snapshot</h1>
+  <button id="btn">📋 Copy Visual Snapshot</button>
+  <div id="status"></div>
+  <p class="info">Captures layout &amp; style tokens (max depth 3) + viewport screenshot. Output is JSON, ~&lt;10KB.</p>
+  <script src="popup.js"></script>
+</body>
+</html>
